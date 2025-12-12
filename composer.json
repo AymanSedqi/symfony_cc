@@ -1,0 +1,27 @@
+{
+    "name": "demo/health-check",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "symfony/console": "^6.0",
+        "symfony/dotenv": "^6.0",
+        "symfony/framework-bundle": "^6.0",
+        "symfony/routing": "^6.0",
+        "symfony/yaml": "^6.0",
+        "doctrine/dbal": "^3.0",
+        "doctrine/orm": "^2.0",
+        "doctrine/doctrine-bundle": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "symfony/flex": true
+        }
+    }
+}
+

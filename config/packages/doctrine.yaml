@@ -1,0 +1,14 @@
+doctrine:
+    dbal:
+        url: '%env(resolve:POSTGRESQL_ADDON_URI)%'
+    orm:
+        auto_generate_proxy_classes: true
+        enable_lazy_ghost_objects: false
+        report_fields_where_declared: true
+        mappings:
+            App:
+                is_bundle: false
+                dir: '%kernel.project_dir%/src/Entity'
+                prefix: 'App\Entity'
+                alias: App
+

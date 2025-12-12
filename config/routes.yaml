@@ -1,0 +1,4 @@
+health:
+    path: /
+    controller: App\Controller\HealthController::check
+
